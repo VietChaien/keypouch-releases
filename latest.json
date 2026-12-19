@@ -1,0 +1,9 @@
+{
+  "version": "0.0.1",
+  "versionCode": 1,
+  "url": "https://github.com/VietChaien/keypouch-releases/releases/download/v0.0.1/keypouch-0.0.1.apk",
+  "sha256": "b52452926a1dc9080f9093ab31dedffd1a9f59ea21c9870db0a14a43f6071101",
+  "certSha256": "cf14e9abe97f1acd47ae1a1ad36379b1b01a490605e6ed05b70f8579b71bfebd",
+  "minSdk": 29,
+  "notes": "Keypouch 0.0.1 — bản đầu tiên phát hành qua GitHub.\n\n- Kho mật khẩu mã hóa đầu-cuối, đồng bộ qua Firebase, tự điền trên Android.\n- Đăng nhập bằng email hoặc Google; sao lưu .keypouch cục bộ và Google Drive.\n- Tự kiểm bản cập nhật từ repo này (tắt được trong Cài đặt › Giới thiệu).\n\nKiểm tra trước khi cài: SHA-256 của APK phải khớp giá trị trong latest.json và trên https://keypouch.vietchaien.site/security.\nBản thử nghiệm sớm, chỉ dùng cá nhân.\n"
+}
