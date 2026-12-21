@@ -1,9 +1,9 @@
 {
-  "version": "0.0.4",
-  "versionCode": 4,
-  "url": "https://github.com/VietChaien/keypouch-releases/releases/download/v0.0.4/keypouch-0.0.4.apk",
-  "sha256": "42e840aa898dc4ab3716ea89d6093da0c67514ca719874f3353e95924fc48f3d",
+  "version": "0.0.5",
+  "versionCode": 5,
+  "url": "https://github.com/VietChaien/keypouch-releases/releases/download/v0.0.5/keypouch-0.0.5.apk",
+  "sha256": "e9295b53e5343c39b8d71f2e01a2b24aeaecefdd638154eaac65a687bb92a3ed",
   "certSha256": "cf14e9abe97f1acd47ae1a1ad36379b1b01a490605e6ed05b70f8579b71bfebd",
   "minSdk": 29,
-  "notes": "Keypouch 0.0.4\n\nMới: Tổ chức (Beta)\n- Tạo Tổ chức và Collection để chia sẻ mật khẩu với nhóm. Người tạo là Chủ duy nhất của Tổ chức: chỉ Chủ mời, xác nhận, gỡ, thu hồi Thành viên và đặt quyền.\n- Mời bằng mã QR hoặc link. Trước khi tin nhau, hai bên so Cụm từ xác minh 12 từ qua một kênh khác (gặp trực tiếp, gọi điện).\n- Năm mức quyền trên từng Collection: Xem; Xem, ẩn mật khẩu; Sửa; Sửa, ẩn mật khẩu; Quản lý. \"Ẩn mật khẩu\" chỉ là giới hạn giao diện, không phải ranh giới mã hóa.\n- Chuyển Mục cá nhân vào Tổ chức, lọc Kho theo Tổ chức và Collection, xuất / nhập Mục Tổ chức.\n\nCảnh báo Beta\n- Dữ liệu tổ chức có thể bị xóa và tạo lại khi Keypouch cập nhật. Hãy giữ bản sao ở nơi khác.\n- Phần mã hóa của Tổ chức CHƯA được chuyên gia mật mã độc lập đánh giá. Chủ sản phẩm chấp nhận rủi ro này để phát hành Beta. Các rủi ro còn lại được công bố tại https://keypouch.vietchaien.site/security.\n- Chủ là điểm hỏng duy nhất: Chủ mất Tài khoản hoặc đặt lại Kho thì Tổ chức không còn ai quản trị (Thành viên vẫn đọc / ghi Mục tới khi Tổ chức bị xóa).\n\nXóa Tài khoản\n- \"Xóa tài khoản\" trong Cài đặt xóa toàn bộ dữ liệu của bạn trên máy chủ.\n- Nếu bạn là Chủ của Tổ chức nào, Tổ chức đó bị xóa NGAY cho mọi Thành viên (màn xác nhận liệt kê từng Tổ chức). Muốn Thành viên có 72 giờ xuất dữ liệu, hãy \"Xóa tổ chức\" trước. Tổ chức bạn chỉ là Thành viên thì bạn rời.\n- Đặt lại Kho khi đang là Chủ: các Tổ chức đó được lên lịch xóa sau 72 giờ.\n\nĐồng bộ nhiều máy cùng Tài khoản\n- Trạng thái Tổ chức (đã rời, bị gỡ, \"Không khớp\", cụm từ đã so) đồng bộ giữa các máy. Người bị gỡ không còn thấy Tổ chức trên mọi máy.\n- Đã kiểm đồng bộ Kho cá nhân và Cài đặt giữa hai máy: Mục, Thư mục, Yêu thích, danh sách không lưu / chặn Tự điền, thiết bị tin cậy.\n\nCần cập nhật mọi máy\n- Sau khi bản này phát hành, các bản cũ hơn 0.0.4 chuyển sang chế độ chỉ đọc (xem, xuất, cập nhật). Hãy cập nhật Keypouch trên mọi máy đang dùng cùng Tài khoản.\n"
+  "notes": "Keypouch 0.0.5\n\nSửa lỗi\n- Sửa lỗi văng app khi đặt tên Tổ chức / Collection (gõ tên lúc tạo hoặc đổi tên) và khi mở danh sách Tổ chức, Collection, lời mời có tên. Lỗi có ở bản 0.0.4 trên mọi ngôn ngữ máy.\n\nMọi tính năng của 0.0.4 (Tổ chức Beta, xóa Tài khoản, đồng bộ nhiều máy) giữ nguyên. Hãy cập nhật Keypouch trên mọi máy đang dùng cùng Tài khoản.\n"
 }
